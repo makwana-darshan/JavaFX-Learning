@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+	xmlns:fx="http://javafx.com/fxml"
+	fx:controller="com.darshan.billing.controller.LoginController"
+	alignment="CENTER" spacing="12">
+	<padding>
+		<Insets top="40" right="40" bottom="40" left="40" />
+	</padding>
+
+	<Label text="Shop Billing Login"
+		style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+	<TextField fx:id="usernameField" promptText="Username"
+		maxWidth="260" />
+	<PasswordField fx:id="passwordField"
+		promptText="Password" maxWidth="260" />
+	<Button text="Login" onAction="#handleLogin"
+		defaultButton="true" prefWidth="260" />
+	<Label fx:id="messageLabel" />
+</VBox>
