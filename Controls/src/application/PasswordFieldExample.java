@@ -20,6 +20,8 @@ public class PasswordFieldExample extends Application {
 		Label label = new Label();
 		label.setFont(Font.font("Roboto", FontWeight.BOLD, 14));
 
+		pass.setSkin(new MySkin(pass, "*"));
+
 		HBox root = new HBox(10);
 		root.setPadding(new Insets(10));
 		root.getChildren().add(pass);
@@ -36,7 +38,7 @@ public class PasswordFieldExample extends Application {
 			} else if (len >= 4 && len <= 8) {
 				label.setText("Good");
 				label.setTextFill(Color.BLUE);
-			} else {
+			} else if (len > 8) {
 				label.setText("Strong");
 				label.setTextFill(Color.GREEN);
 			}
