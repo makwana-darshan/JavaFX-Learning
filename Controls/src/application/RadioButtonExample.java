@@ -48,7 +48,7 @@ public class RadioButtonExample extends Application {
 		root.getChildren().addAll(l1, b1, b2, b3, l2);
 		Scene scene = new Scene(root, 400, 400);
 		stage.setScene(scene);
-		stage.setTitle("Checkbox Example");
+		stage.setTitle("RadioButton Example");
 		stage.show();
 	}
 
