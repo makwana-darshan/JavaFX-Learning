@@ -33,6 +33,7 @@ public class ComboBoxExample extends Application {
 		combo.setFocusTraversable(false);
 		combo.setVisibleRowCount(4);
 		
+		
 		combo.setOnAction(_->{
 			System.out.println(combo.getValue());
 		});
