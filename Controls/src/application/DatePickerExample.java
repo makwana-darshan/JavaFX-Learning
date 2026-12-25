@@ -1,5 +1,7 @@
 package application;
 
+import java.time.LocalDate;
+
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.control.DatePicker;
@@ -19,6 +21,7 @@ public class DatePickerExample extends Application {
 		Label label = new Label("Value : ");
 		label.setFont(Font.font(20));
 		DatePicker date = new DatePicker();
+		date.setValue(LocalDate.now());
 
 		date.setOnAction(_->{
 			label.setText("Value : "+date.getValue().toString());
